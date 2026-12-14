@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Builds Stargate?</title>
+<meta name="claude:search" content="A minimal newspaper-style visual investigation of the companies and imported hardware behind the Stargate AI datacenter in Abilene, Texas, traced with Sayari MCP. White page, serif headline, one flow diagram, a small bar chart and three short findings. Similar to a New York Times graphics story.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121212;--mute:#727272;--rule:#e2e2e2;--red:#c9302c;--bg:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+.col{max-width:620px;margin:0 auto;padding:0 20px}
+.wide{max-width:1000px;margin:0 auto;padding:0 20px}
+.sans{font-family:"Libre Franklin",Helvetica,Arial,sans-serif}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.col{padding:64px 20px 44px;text-align:center}
+.kick{font:500 13px/1 "Libre Franklin",sans-serif;color:var(--mute);margin-bottom:18px}
+h1{font:700 clamp(36px,6vw,54px)/1.05 "Source Serif 4",Georgia,serif;margin:0 0 16px;letter-spacing:-.01em}
+.dek{font-size:20px;line-height:1.45;color:#333;margin:0 auto 22px;max-width:560px}
+.by{font:400 13px/1.4 "Libre Franklin",sans-serif;color:var(--mute)}
+.by b{color:var(--ink);font-weight:500}
+</style>
+<header class="col">
+  <div class="kick">Beyond the Brand · Sayari MCP investigation</div>
+  <h1>Who Builds Stargate?</h1>
+  <p class="dek">OpenAI's $500 billion project has a famous name. The companies that actually build it, and the hardware they import, are much harder to see.</p>
+  <div class="by">By <b>Chelsea</b> · NYU Center for Global Affairs · December 2026</div>
+</header>
+
+<style>
+figure{margin:24px auto 8px;border-top:1px solid var(--ink);padding-top:14px}
+.ftitle{font:700 15px/1.3 "Libre Franklin",sans-serif;margin:0 0 4px}
+.fsub{font:400 14px/1.4 "Libre Franklin",sans-serif;color:var(--mute);margin:0 0 10px}
+svg text{font-family:"Libre Franklin",Helvetica,Arial,sans-serif}
+.flow path{stroke-dasharray:var(--d,none);animation:draw 1.6s ease-out both}
+.flow path.solid{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 1.4s ease-out forwards}
+.flow path.solid:nth-child(n+4){animation-delay:.5s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.halo{fill:none;stroke:#121212;stroke-opacity:.15;stroke-width:6}
+.pulse{fill:none;stroke:#c9302c;stroke-width:1.2;transform-origin:190px 100px;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{from{r:6;opacity:.9}to{r:20;opacity:0}}
+.hov g.nd{transition:opacity .2s}.hov:hover g.nd{opacity:.35}.hov g.nd:hover{opacity:1}
+.key{display:flex;flex-wrap:wrap;gap:18px;font:400 12px/1 "Libre Franklin",sans-serif;color:var(--mute);margin-top:8px}
+.key i{display:inline-block;width:24px;border-top:1.5px solid var(--ink);vertical-align:middle;margin-right:6px}
+figcaption{font:400 12px/1.4 "Libre Franklin",sans-serif;color:var(--mute);margin-top:10px}
+.scroll{overflow-x:auto}
+figure figure,article figure{border-top:1px solid var(--ink)}
+</style>
+<figure class="wide">
+  <p class="ftitle">From factory to chatbot</p>
+  <p class="fsub">How hardware and contracts flow into the Abilene, Texas, campus</p>
+  <div class="scroll">
+  <svg class="hov" viewBox="0 0 1000 380" style="width:100%;min-width:720px" role="img" aria-label="Flow from suppliers to Crusoe to site companies to Oracle to OpenAI">
+    <g font-size="11" fill="#727272" letter-spacing=".04em">
+      <text x="180" y="24" text-anchor="end">SUPPLIERS</text>
+      <text x="390" y="24" text-anchor="middle">BUILDER</text>
+      <text x="600" y="24">SITE COMPANIES</text>
+      <text x="800" y="24" text-anchor="middle">TENANT</text>
+      <text x="950" y="24" text-anchor="middle">USER</text>
+    </g>
+    <line x1="0" y1="36" x2="1000" y2="36" stroke="#e2e2e2"/>
+
+    <g class="flow" fill="none" stroke-width="1.5">
+      <path class="solid" d="M196,100 C290,100 300,190 380,190" stroke="#c9302c"/>
+      <path class="solid" d="M196,200 C290,200 300,190 380,190" stroke="#121212"/>
+      <path class="solid" d="M196,300 C290,300 300,190 380,190" stroke="#121212"/>
+      <path class="solid" d="M400,190 C480,190 500,110 584,110" stroke="#121212"/>
+      <path class="solid" d="M592,118 L592,182" stroke="#121212"/>
+      <path d="M400,190 C480,190 500,280 584,280" stroke="#121212" stroke-dasharray="5 4"/>
+      <path d="M752,190 L790,190" stroke="#121212" stroke-dasharray="5 4"/>
+      <path d="M810,190 L940,190" stroke="#121212" stroke-dasharray="5 4"/>
+      <path d="M950,300 L950,200" stroke="#121212" stroke-dasharray="1.5 4"/>
+    </g>
+
+    <g fill="#121212">
+      <circle cx="190" cy="100" r="6" fill="#c9302c"/><circle class="pulse" cx="190" cy="100" r="6"/><circle cx="190" cy="200" r="6"/><circle cx="190" cy="300" r="6"/>
+      <circle cx="390" cy="190" r="10"/><circle class="halo" cx="390" cy="190" r="16"/><circle class="halo" cx="800" cy="190" r="13"/><circle class="halo" cx="950" cy="190" r="13"/>
+      <circle cx="592" cy="110" r="6"/><circle cx="592" cy="190" r="6"/><circle cx="592" cy="280" r="6"/>
+      <circle cx="800" cy="190" r="8"/><circle cx="950" cy="190" r="8"/>
+      <circle cx="950" cy="306" r="6" fill="#fff" stroke="#121212" stroke-width="1.5"/>
+    </g>
+
+    <g font-size="11.5" fill="#c9302c">
+      <path d="M200,93 L226,68" stroke="#c9302c" stroke-width=".8" fill="none"/>
+      <text x="230" y="56">On the Pentagon's list of</text>
+      <text x="230" y="70">Chinese military companies</text>
+    </g>
+    <g font-size="14" fill="#121212">
+      <text x="176" y="96" text-anchor="end" font-weight="700" fill="#c9302c">CATL</text>
+      <text x="176" y="113" text-anchor="end" font-size="12" fill="#727272">China · battery containers</text>
+      <text x="176" y="196" text-anchor="end" font-weight="700">Flex Penang</text>
+      <text x="176" y="213" text-anchor="end" font-size="12" fill="#727272">Malaysia · Juniper routers</text>
+      <text x="176" y="296" text-anchor="end" font-weight="700">Aohai</text>
+      <text x="176" y="313" text-anchor="end" font-size="12" fill="#727272">Indonesia · mining rigs</text>
+
+      <text x="390" y="166" text-anchor="middle" font-weight="700">Crusoe</text>
+      <text x="390" y="222" text-anchor="middle" font-size="12" fill="#727272">Denver developer</text>
+
+      <text x="606" y="106" font-weight="700">Longhorn JV</text>
+      <text x="606" y="122" font-size="12" fill="#727272">2024 · likely financing JV</text>
+      <text x="606" y="186" font-weight="700">Abilene DC 1</text>
+      <text x="606" y="202" font-size="12" fill="#727272">2024 · c/o Crusoe</text>
+      <text x="606" y="276" font-weight="700">Lancium</text>
+      <text x="606" y="292" font-size="12" fill="#727272">land and power</text>
+
+      <text x="800" y="166" text-anchor="middle" font-weight="700">Oracle</text>
+      <text x="800" y="220" text-anchor="middle" font-size="12" fill="#727272">15-year lease</text>
+      <text x="950" y="166" text-anchor="middle" font-weight="700">OpenAI</text>
+      <text x="940" y="332" text-anchor="end" font-weight="700">“Stargate, LLC”</text>
+      <text x="940" y="348" text-anchor="end" font-size="12" fill="#727272">registered the day after the announcement</text>
+    </g>
+  </svg>
+  </div>
+  <div class="key"><span><i></i>Public record</span><span><i style="border-top-style:dashed"></i>News reports</span><span><i style="border-top-style:dotted;border-top-width:2px"></i>Inferred</span><span><i style="border-top:2px solid #c9302c"></i>Pentagon 1260H list</span></div>
+  <figcaption>Source: Sayari Graph via MCP (corporate registries, U.S. customs records); news reports.</figcaption>
+</figure>
+
+<style>
+article p{margin:0 0 20px}
+h2{font:700 24px/1.25 "Source Serif 4",Georgia,serif;margin:44px 0 12px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);margin:34px 0 26px}
+.stats div{padding:14px 12px 16px 0}
+.stats div+div{border-left:1px solid var(--rule);padding-left:14px}
+.stats b{display:block;font:700 40px/1 "Libre Franklin",sans-serif;margin-bottom:6px}
+.stats span{display:block;font:400 13px/1.35 "Libre Franklin",sans-serif;color:var(--mute)}
+.doc{position:relative;background:#faf9f6;border:1px solid var(--rule);margin:26px 0 34px;padding:16px 20px 18px;font-family:"Libre Franklin",sans-serif;box-shadow:0 1px 0 var(--rule),0 3px 0 -1px #faf9f6,0 4px 0 -1px var(--rule)}
+.dh{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);border-bottom:1px dashed #cfcfcf;padding-bottom:8px;margin-bottom:10px}
+.doc dl{display:grid;grid-template-columns:92px minmax(0,1fr);gap:7px 12px;margin:0;font-size:14px}
+.doc dt{color:var(--mute)}.doc dd{margin:0;font-weight:500}
+.doc small{font-weight:400;color:var(--mute);margin-left:6px}
+.doc mark{background:linear-gradient(transparent 55%,#f4d35e 55%);padding:0 2px}
+.doc .gap{color:var(--red);font-style:italic;font-weight:400}
+.stamp{position:absolute;right:18px;bottom:18px;transform:rotate(-8deg);border:2px solid var(--red);color:var(--red);font:700 11px/1.2 "Libre Franklin",sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:6px 10px;opacity:.85}
+@media(max-width:520px){.stamp{position:static;display:inline-block;margin-top:12px}.stats b{font-size:30px}}
+article > p:first-of-type::first-letter{float:left;font:700 62px/.82 "Source Serif 4",Georgia,serif;padding:6px 8px 0 0}
+h2::before{content:"";display:block;width:36px;border-top:3px solid var(--ink);margin-bottom:12px}
+.bars{margin:28px 0 30px;border-top:1px solid var(--ink);padding-top:12px}
+.row{display:grid;grid-template-columns:90px minmax(0,1fr) 34px;gap:10px;align-items:center;font:400 14px/1 "Libre Franklin",sans-serif;margin:9px 0}
+.row div{height:18px;background:var(--ink)}
+.row b{font-weight:700;text-align:right}
+.note{font:400 12px/1.4 "Libre Franklin",sans-serif;color:var(--mute);margin-top:8px}
+</style>
+<article class="col">
+  <p style="margin-top:34px">In January 2025, OpenAI, Oracle and SoftBank announced Stargate as one big venture. I used the Sayari MCP tools to follow the paper trail behind its first campus in Abilene, Texas. The trail does not lead to one company. It leads to a chain of small, separately registered firms and to factories in three Asian countries.</p>
+
+  <div class="stats">
+    <div><b>62</b><span>companies in Sayari named “Stargate”</span></div>
+    <div><b>102</b><span>shipments into the builder, Crusoe</span></div>
+    <div><b>3</b><span>Asian countries supplying the hardware</span></div>
+  </div>
+  <p>Almost none of the “Stargate” companies have anything to do with OpenAI. The only plausible match is a Delaware LLC registered the day after the White House announcement. It lists no owners or officers.</p>
+
+  <div class="doc">
+    <div class="dh"><span>Registry record</span><span>Summary of Sayari data</span></div>
+    <dl>
+      <dt>Name</dt><dd>STARGATE, LLC</dd>
+      <dt>Jurisdiction</dt><dd>Delaware, U.S.</dd>
+      <dt>File no.</dt><dd>10056239</dd>
+      <dt>Formed</dt><dd><mark>Jan. 22, 2025</mark> <small>one day after the announcement</small></dd>
+      <dt>Agent</dt><dd>CSC, a mass-registration service</dd>
+      <dt>Owners</dt><dd class="gap">Not disclosed</dd>
+      <dt>Officers</dt><dd class="gap">Not disclosed</dd>
+    </dl>
+    <div class="stamp">No owner<br>on record</div>
+  </div>
+
+  <h2>The builder sits behind a set of shell companies</h2>
+  <p>The campus is developed by Crusoe, a former crypto-mining firm. Texas records show its site companies share the same officers and Crusoe's Denver address. One of them, Longhorn JV, was formed in the same month that Crusoe announced a $3.4 billion joint venture with investors Blue Owl and Primary Digital.</p>
+
+  <h2>The hardware comes from Asia</h2>
+  <div class="bars">
+    <p class="ftitle" style="margin:0 0 2px">Shipments to Crusoe by origin</p>
+    <p class="fsub" style="margin:0 0 10px">U.S. import records, 2023–2026</p>
+    <div class="row"><span>China</span><div style="width:100%"></div><b>26</b></div>
+    <div class="row"><span>Malaysia</span><div style="width:77%"></div><b>20</b></div>
+    <div class="row"><span>Indonesia</span><div style="width:65%"></div><b>17</b></div>
+    <p class="note">Top three origins of 102 records. Source: Sayari trade data.</p>
+  </div>
+  <figure style="margin:30px 0 26px">
+    <p class="ftitle">When the shipments arrived</p>
+    <p class="fsub">Selected import records to Crusoe, by supplier</p>
+    <svg viewBox="0 0 690 190" style="width:100%" role="img" aria-label="Timeline of shipments 2024 to 2026">
+      <g font-family="Libre Franklin" font-size="13" fill="#727272">
+        <line x1="100" y1="150" x2="610" y2="150" stroke="#121212"/>
+        <g stroke="#121212"><line x1="100" y1="150" x2="100" y2="155"/><line x1="270" y1="150" x2="270" y2="155"/><line x1="440" y1="150" x2="440" y2="155"/><line x1="610" y1="150" x2="610" y2="155"/></g>
+        <text x="100" y="170" text-anchor="middle">2024</text><text x="270" y="170" text-anchor="middle">2025</text><text x="440" y="170" text-anchor="middle">2026</text><text x="610" y="170" text-anchor="middle">2027</text>
+        <g stroke="#e2e2e2"><line x1="100" y1="40" x2="610" y2="40"/><line x1="100" y1="80" x2="610" y2="80"/><line x1="100" y1="120" x2="610" y2="120"/></g>
+        <line x1="270" y1="18" x2="270" y2="150" stroke="#121212" stroke-dasharray="2 3"/>
+        <text x="276" y="22" fill="#121212">Stargate announced</text>
+        <text x="0" y="44" fill="#121212" font-weight="700">Aohai</text>
+        <text x="0" y="84" fill="#121212" font-weight="700">Flex Penang</text>
+        <text x="0" y="124" fill="#c9302c" font-weight="700">CATL</text>
+      </g>
+      <g fill="#121212">
+        <circle cx="142" cy="40" r="5"/><circle cx="199" cy="40" r="6.5"/>
+        <circle cx="440" cy="80" r="5"/><circle cx="454" cy="80" r="7.5"/>
+      </g>
+      <g fill="#c9302c"><circle cx="426" cy="120" r="7"/><circle cx="511" cy="120" r="5"/></g>
+      <g font-family="Libre Franklin" font-size="13" fill="#727272">
+        <text x="210" y="44">mining rigs</text>
+        <text x="468" y="84">routers, line cards</text>
+        <text x="524" y="124" fill="#c9302c">battery containers</text>
+      </g>
+    </svg>
+    <figcaption>Dot size shows number of records. Source: Sayari trade data.</figcaption>
+  </figure>
+  <p>The Chinese shipments are battery containers from CATL, a company the Pentagon lists as linked to China's military. Malaysia sends network routers. Indonesia sent bitcoin-mining machines, from Crusoe's earlier business.</p>
+
+  <h2>The ethical risk is one layer down</h2>
+  <p>Sayari flags several of Crusoe's second-tier component suppliers for forced-labor and child-labor exposure. These are screening signals, not proof of abuse. But they show where a “responsible” datacenter would need to look: not at the building, but inside the boxes shipped to it.</p>
+</article>
+
+<style>
+.method{border-top:1px solid var(--ink);margin-top:52px;padding-top:14px}
+.method ol{margin:8px 0 0;padding-left:18px;font:400 14px/1.7 "Libre Franklin",sans-serif}
+.method code{font:500 13px "Libre Franklin",sans-serif;background:#f3f3f3;padding:1px 5px}
+footer.col{margin:48px auto 70px;font:400 12px/1.6 "Libre Franklin",sans-serif;color:var(--mute);border-top:1px solid var(--rule);padding-top:14px}
+</style>
+<section class="col method">
+  <p class="ftitle">How this was done</p>
+  <ol>
+    <li><code>search_entities</code> — found 62 “Stargate” firms and the site companies</li>
+    <li><code>get_entity_profile</code> — officers, addresses and parent companies</li>
+    <li><code>search_trade_facets</code> — 102 shipments to Crusoe by country and product</li>
+    <li><code>search_shipments</code> — the specific goods from each supplier</li>
+    <li><code>get_upstream_supply_chain</code> — second-tier suppliers and risk flags</li>
+  </ol>
+</section>
+<footer class="col">
+  Sources: Sayari Graph via Sayari MCP (Dec. 2026); ENR (Jan. 2025); DatacenterDynamics (Oct. 2024); RCR Wireless (May 2025); U.S. Department of Defense Section 1260H list (Jan. 2025). Links that go into Sayari require a login. Risk flags are screening signals, not allegations.
+</footer>
+</body>
+</html>
